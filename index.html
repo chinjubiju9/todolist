@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODOLIST</title>
+  <link rel="shortcut icon"
+    href="https://tse3.mm.bing.net/th/id/OIP.X0exN5oXzD94pBoEBwz5TQHaJl?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3"
+    type="image/x-icon">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- js -->
+     <script src="./script.js">
+     </script>
+</head>
+
+<body class="bg-fuchsia-200">
+  <div class="flex">
+    <!-- Left side image -->
+    <div class="w-2/5 p-10">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.YzwF698_kjpJ1xsrvUJ-kAHaGG?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3"
+        class="w-96 h-80" alt="">
+    </div>
+
+    <!-- Right side form -->
+    <div class="w-3/5 p-10">
+      <p class="text-4xl font-bold text-center">My ToDo App</p>
+
+      <form class="flex items-center max-w-sm mx-auto mt-6">
+        <div class="relative w-full">
+          <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.YzwF698_kjpJ1xsrvUJ-kAHaGG?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3"
+              width="20px" alt="">
+          </div>
+          <input id="taskInput" type="text" id="simple-search"
+            class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500
+            focus:border-blue-500 block w-full ps-10 p-2.5"
+            placeholder="enter your list" required />
+        </div>
+
+        <button onclick="addTask()" type="button"
+          class="p-2.5 ms-3 text-sm font-medium text-white  rounded-lg border hover:bg-blue-600">
+          <img src="https://cdn3d.iconscout.com/3d/premium/thumb/add-6332692-5209363.png" width="60px" alt="">
+        </button>
+      </form>
+      <ul id="taskList" class="ml-20 mt-4 space-y-2">
+
+      </ul>
+    </div>
+  </div>
+</body>
+
+</html>
